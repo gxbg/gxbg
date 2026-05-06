@@ -1,16 +1,16 @@
-## Hi there 👋
+### Oi, eu sou o Gabriel 👋
 
-<!--
-**gxbg/gxbg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tenho 20 anos e estudo Ciências da Computação. Estou focado em desenvolvimento back-end com Python e automações com n8n.
 
-Here are some ideas to get you started:
+Atualmente aprendendo:
+- Python (lógica, estruturas de dados, projetos práticos)
+- Back-end com FastAPI e PostgreSQL
+- Automações com n8n
+- Git e boas práticas de versionamento
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Contato:**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gabdpgil-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/gabdpgil-05447130b/)
+[![Gmail](https://img.shields.io/badge/Gmail-gabrielgil0909@gmail.com-red?style=flat&logo=gmail)](mailto:gabrielgil0909@gmail.com)
